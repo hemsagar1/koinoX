@@ -4,6 +4,8 @@
 
 **One Campus, One Management**
 
+🚧 **Work in progress · Flutter prototype**
+
 A Flutter campus-management prototype that brings student services and administrative workflows into a single experience.
 
 ![Flutter](https://img.shields.io/badge/Flutter-02569B?logo=flutter&logoColor=white)
@@ -102,7 +104,7 @@ test/                     # Widget smoke test
 
 ## Contributing
 
-See [CONTRIBUTING.md](CONTRIBUTING.md) for development and review guidance.
+Contributions are welcome! Try a student or administrator workflow with sample data and report any issues, improve the docs, or add a test. See [CONTRIBUTING.md](CONTRIBUTING.md) for development and review guidance.
 
 ## Maintainer
 
